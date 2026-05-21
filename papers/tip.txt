@@ -1,0 +1,188 @@
+这 5 个文献文件夹与“三类世界模型”分类的关系
+
+我们的综述可以采用“三类一级分类”：
+
+1. 强化学习/RNN传统派
+2. 嵌入预测派
+3. 生成派
+
+当前 papers/ 下面的 5 个文件夹
+它们与三类分类的关系如下。
+
+
+一、01_world_models -> 对应“强化学习/RNN传统派”
+
+这个文件夹是三类分类中的第一类，也是世界模型发展的经典主线。
+
+主要包括：
+
+- World Models
+- PlaNet
+- Dreamer
+- DreamerV2
+- DreamerV3
+- MuZero
+- EfficientZero
+- TD-MPC
+- TD-MPC2
+- IRIS
+- DayDreamer
+
+这一类重点讲：
+
+- 如何把环境压缩成 latent state
+- 如何用 RNN/RSSM/Transformer 等建模环境动力学
+- 如何在模型内部进行想象 rollout
+- 如何把世界模型用于强化学习、规划和控制
+
+在论文目录中主要放在：
+
+- 第 3 章：世界模型算法谱系
+- 第 5 章：动力学层
+- 第 6 章：决策层
+
+
+二、02_jepa_latent_prediction -> 对应“嵌入预测派”
+
+这个文件夹对应三类分类中的第二类。
+
+主要包括：
+
+- A Path Towards Autonomous Machine Intelligence
+- I-JEPA
+- V-JEPA
+- V-JEPA 2
+- Physical Planning with JEPA World Models
+- Value-guided Action Planning with JEPA World Models
+- LeWorldModel
+- DINOv2
+
+这一类重点讲：
+
+- 不直接重建完整像素
+- 在 embedding / latent representation 空间预测缺失部分或未来状态
+- 更强调语义抽象、物理结构和可规划表征
+- 适合智能空间中的长期理解、高层预测和规划
+
+在论文目录中主要放在：
+
+- 第 3 章：世界模型算法谱系
+- 第 4 章：表征层
+- 第 5 章：动力学层
+
+
+三、03_generative_video_worlds -> 对应“生成派”
+
+这个文件夹对应三类分类中的第三类。
+
+主要包括：
+
+- Genie
+- GAIA-1
+- DriveDreamer
+- DriveDreamer4D
+- MUVO
+- OccWorld
+- Copilot4D
+- Drive-WM
+- Vista
+
+这一类重点讲：
+
+- 直接生成未来视频、驾驶场景、3D/4D 占据世界或交互环境
+- 用扩散模型、视频生成模型、多模态生成模型构建可控未来
+- 适合自动驾驶、机器人训练、场景推演、仿真数据生成和 AR/VR
+
+在论文目录中主要放在：
+
+- 第 3 章：世界模型算法谱系
+- 第 5 章：动力学层
+- 第 7 章：智能空间应用
+
+
+四、04_spatial_representation -> 不是一级世界模型分类，而是“空间表征支撑层”
+
+这个文件夹不直接对应三类世界模型中的某一类，而是支撑所有三类世界模型的“空间表示基础”。
+
+主要包括：
+
+- NeRF
+- 3D Gaussian Splatting
+- Occupancy Networks
+- BEVFormer
+- MapTR
+- OpenOccupancy
+
+这一组文献重点回答：
+
+- 智能空间如何被表示
+- 世界模型的输入状态和内部状态是什么
+- 2D 图像、视频、BEV、occupancy、NeRF、3DGS、地图和 3D/4D 表征各自适合什么任务
+
+它与三类世界模型的关系：
+
+- 强化学习/RNN传统派需要空间表征作为 latent state 的来源
+- 嵌入预测派需要空间表征作为 embedding prediction 的对象
+- 生成派需要空间表征作为视频、3D、4D 世界生成的结构基础
+
+在论文目录中主要放在：
+
+- 第 4 章：表征层
+- 第 7 章：智能空间应用
+- 第 8 章：数据集与评价指标
+
+
+五、05_embodied_smart_spaces -> 不是一级世界模型分类，而是“智能空间应用与具身决策支撑层”
+
+这个文件夹也不直接对应三类世界模型中的某一类，而是用于支撑“世界模型在智能空间中的应用”。
+
+主要包括：
+
+- PaLM-E
+- RT-1
+- RT-2
+- SayCan
+- Open X-Embodiment
+- Habitat
+
+这一组文献重点回答：
+
+- 世界模型如何服务机器人、具身智能和真实空间任务
+- 视觉、语言和动作如何连接
+- 智能体如何在空间中执行导航、操作、规划和人机协作
+- 智能空间中的世界模型最终如何落到行动和决策
+
+它与三类世界模型的关系：
+
+- 强化学习/RNN传统派提供底层控制和规划思想
+- 嵌入预测派提供语义理解和高层表征
+- 生成派提供可交互环境、仿真和未来场景生成
+- 具身智能文献则说明这些世界模型如何进入真实智能空间任务
+
+在论文目录中主要放在：
+
+- 第 6 章：决策层
+- 第 7 章：智能空间应用
+- 第 8 章：数据集与评价指标
+
+
+
+论文正文：
+
+一级分类：
+1. 强化学习/RNN传统派
+2. 嵌入预测派
+3. 生成派
+
+支撑层：
+4. 空间表征层
+5. 具身智能与智能空间应用层
+
+- 01_world_models 是第一类世界模型
+- 02_jepa_latent_prediction 是第二类世界模型
+- 03_generative_video_worlds 是第三类世界模型
+- 04_spatial_representation 是三类世界模型共同需要的空间表示基础
+- 05_embodied_smart_spaces 是三类世界模型在智能空间中的应用落点
+
+前三个文件夹对应“世界模型算法三分类”
+后两个文件夹对应“智能空间综述特色”：一个讲空间如何表示，一个讲世界模型如何用于具身智能和真实空间决策。
